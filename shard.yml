@@ -2,7 +2,7 @@ name: lc3-vm
 version: 0.1.0
 
 authors:
-  - Andra Antariksa <randspace0@protonmail.me>
+  - randspace0 <randspace0@proton.me>
 
 targets:
   lc3-vm:
